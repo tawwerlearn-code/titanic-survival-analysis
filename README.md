@@ -2,6 +2,7 @@
 
 # تحليل نجاة ركاب تايتانك
 
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/titanic-survival-analysis/blob/main/titanic_survival_analysis.ipynb)
 
 مشروع تحليل بيانات بـ Python يجيب عن سؤال واحد: **هل اختلفت نسبة النجاة بحسب الجنس ودرجة التذكرة والفئة العمرية؟**
